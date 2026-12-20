@@ -1,17 +1,39 @@
+<img src="./assets/snow.svg" width="100%" alt="" />
+
 # Hi, I'm Peter 👋
 
-<img src="./kyubey.gif" align="right" height="120" alt="Kyubey" />
+<img src="./assets/kyubey.gif" align="right" height="120" alt="Kyubey" />
 
-Software engineer. I build small, finished things in the browser: games, generators and tools that run without a backend when they can, and I write about what I learn along the way.
+Full-stack engineer. I build web systems end to end, from database schemas and APIs to interfaces and deploys. I also make developer tools for AI coding agents, and games and generators that run in the browser.
 
-[Portfolio](https://peter-present.xyz/) · [Blog](https://blog.peter-present.xyz/)
+[Portfolio](https://peter-present.xyz/) · [Blog](https://experiment.peter-present.xyz/blog)
+
+## AI tooling
+
+<a href="https://giphy.com/stickers/cat-pixel-bongo-UQ1EI1ML2ABQdbebup"><img src="https://media.giphy.com/media/UQ1EI1ML2ABQdbebup/200w.gif" align="right" height="110" alt="A white pixel cat tapping its paws" /></a>
+
+- [my-agent](https://github.com/peterpresentpham/my-agent): skills and subagents for Claude Code that trace code flows, plan large tasks and check the impact of a change, with `file:line` evidence.
+- [AI Manager](https://github.com/peterpresentpham/ai-manager): a local-only desktop app to browse and manage Claude Code and Codex conversations and settings.
+
+## Other projects
+
+<p>
+  <a href="https://fantasy.peter-present.xyz/"><img src="./assets/fantasy-world.gif" width="49%" alt="Fantasy World: nations growing across a generated map over 1,000 years" /></a>
+  <a href="https://decipher.peter-present.xyz/"><img src="./assets/decipher.gif" width="49%" alt="Decipher: a different alien script and theme each day" /></a>
+</p>
+
+- [Fantasy World](https://fantasy.peter-present.xyz/): a complete fantasy world from a single seed.
+- [Decipher](https://decipher.peter-present.xyz/): a new alien language to decode every day.
+- [Experiment Web](https://experiment.peter-present.xyz/): games and simulators, including caro engines running in WebAssembly.
 
 ## How I like to work
+
+<a href="https://giphy.com/stickers/elosskateboards-skateboard-elosgif-teamelos-7QQu2W0lvmvdu2975w"><img src="https://media.giphy.com/media/7QQu2W0lvmvdu2975w/200w.gif" align="right" height="110" alt="An orange cat riding a skateboard" /></a>
 
 - **Deterministic and offline first.** Same seed, same world. No backend unless the problem needs one.
 - **Tested like a product.** Unit tests for generators and solvers, thousands of seeds in bulk, Playwright for real playthroughs.
 - **Documented.** Design docs live next to the code, so the next person (usually me) can pick it up.
-- **AI-assisted, human-owned.** I use Claude Code daily and keep `CLAUDE.md` conventions in each repo so it follows the same rules I do. I also write Claude skills, e.g. one for BA/PO user stories and acceptance criteria.
+- **AI-assisted, human-owned.** I keep `CLAUDE.md` conventions in each repo, and turn recurring mistakes into skill changes.
 
 ## Tech
 
